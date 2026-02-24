@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Data (exclude raw/sensitive data files)
+*.csv
+*.parquet
+data/raw/
+
+# Environment
+.env
+.env.*
+secrets.py
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
